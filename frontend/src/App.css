@@ -1,0 +1,197 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 25px;
+}
+
+h1 {
+  text-align: center;
+  color: #a78bfa;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+h2 {
+  margin: 25px 0 15px;
+  color: #c4b5fd;
+}
+
+form {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #475569;
+  border-radius: 7px;
+  background: #0f172a;
+  color: white;
+  font-size: 16px;
+}
+
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 7px;
+  background: #7c3aed;
+  color: white;
+  cursor: pointer;
+  margin: 5px;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #6d28d9;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.employee-card {
+  background: #1e293b;
+  border: 1px solid #475569;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 15px 0;
+  text-align: center;
+  transition: 0.3s;
+  overflow-wrap: anywhere;
+}
+
+.employee-card:hover {
+  transform: translateY(-4px);
+  border-color: #a78bfa;
+}
+
+.employee-card h3 {
+  color: #c4b5fd;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.employee-card p {
+  margin: 8px;
+  color: #e2e8f0;
+}
+
+.employee-card button:last-child {
+  background: #dc2626;
+}
+
+.employee-card button:last-child:hover {
+  background: #b91c1c;
+}
+
+.dashboard {
+  background: linear-gradient(135deg, #6d28d9, #2563eb);
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px 0;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.dashboard h2 {
+  color: white;
+  margin: 12px 0;
+  font-size: 24px;
+}
+
+.error-message {
+  color: #f87171;
+  font-weight: bold;
+  text-align: center;
+}
+
+.success-message {
+  color: #4ade80;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Tablet Responsive Design */
+
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+    margin: 25px auto;
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  .dashboard h2 {
+    font-size: 19px;
+  }
+
+  form {
+    padding: 18px;
+  }
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 480px) {
+  .container {
+    width: 100%;
+    margin: 15px auto;
+    padding: 12px;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+
+  h2 {
+    font-size: 19px;
+  }
+
+  .dashboard {
+    padding: 15px;
+  }
+
+  .dashboard h2 {
+    font-size: 16px;
+  }
+
+  input {
+    font-size: 14px;
+    padding: 11px;
+  }
+
+  button {
+    width: 100%;
+    margin: 4px 0;
+  }
+
+  .employee-card {
+    padding: 15px;
+  }
+
+  .employee-card h3 {
+    font-size: 18px;
+  }
+}
